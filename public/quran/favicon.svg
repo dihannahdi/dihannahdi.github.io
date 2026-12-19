@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0f766e"/>
+  <!-- open mushaf -->
+  <path d="M32 19c-5-4-12-5-19-4v26c7-1 14 0 19 4z" fill="#fbfaf7"/>
+  <path d="M32 19c5-4 12-5 19-4v26c-7-1-14 0-19 4z" fill="#e5f2ef"/>
+  <path d="M17 22c4-.4 8 .3 11 2M17 27c4-.4 8 .3 11 2M17 32c4-.4 8 .3 11 2M47 22c-4-.4-8 .3-11 2M47 27c-4-.4-8 .3-11 2M47 32c-4-.4-8 .3-11 2" stroke="#0f766e" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".55"/>
+  <!-- rehal (stand) -->
+  <path d="M18 56 46 42M46 56 18 42" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+</svg>
